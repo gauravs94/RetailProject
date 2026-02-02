@@ -19,7 +19,7 @@ pipeline {
         }
         stage('Deploy') {
             steps {
-               echo "Deploy completed successfully"
+               echo "Deploy completed successfully "
             }
         }
   
